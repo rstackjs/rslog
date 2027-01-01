@@ -32,11 +32,11 @@
     "@types/node": "^24.19.5",
     "path-serializer": "^0.8.1",
     "rsbuild-plugin-publint": "^1.0.0",
-    "rstack": "^0.10.2",
+    "rstack": "^0.10.3",
     "strip-ansi": "^7.2.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
     "node": "^20.19.0 || >=22.12.0"
   },
